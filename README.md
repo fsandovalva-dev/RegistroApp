@@ -25,3 +25,13 @@ Para ejecutar este proyecto en un entorno de desarrollo local, asegúrate de ten
 1. Clona el repositorio:
    ```bash
    git clone [https://github.com/fsandovalva-dev/RegistroApp.git](https://github.com/fsandovalva-dev/RegistroApp.git)
+   ```
+2. Instala las dependencias de Node:
+   ```bash
+   npm install
+   ```
+3. Levanta el servidor de desarrollo local:
+   ```bash
+   ionic serve
+   ```
+La aplicación se abrirá automáticamente en tu navegador por defecto en http://localhost:8100.
