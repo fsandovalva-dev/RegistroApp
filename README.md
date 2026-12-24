@@ -1,37 +1,26 @@
-# RegistroApp: Control de Asistencia QR
+# RegistroApp
 
-Aplicación frontend de una sola página (SPA) y despliegue híbrido orientada a la optimización del control de asistencia estudiantil. Este proyecto permite a los usuarios registrar su presencia en clases o eventos de manera autónoma y en tiempo real mediante el escaneo de un código QR.
+App para registrar asistencia en clases escaneando un código QR. Funciona como web y se puede compilar para Android e iOS con Capacitor.
 
-## Stack Tecnológico
+## Tecnologías
 
-El proyecto está desarrollado bajo una arquitectura moderna de componentes web y empaquetado móvil:
+Angular, Ionic, TypeScript, Capacitor y SCSS.
 
-* **Framework Core:** Angular
-* **UI/UX Framework:** Ionic Framework
-* **Lenguaje:** TypeScript
-* **Empaquetado Nativo:** Capacitor
-* **Estilos:** SCSS / CSS Global
+## Qué hace
 
-## Características Principales
+- El estudiante escanea el QR de la clase y queda registrado.
+- El mismo código sirve para web y para móvil.
+- La interfaz se adapta a distintos tamaños de pantalla con los componentes de Ionic.
 
-* **Escaneo de Códigos QR:** Integración de lectura de códigos bidimensionales para la validación instantánea de credenciales.
-* **Arquitectura Híbrida:** Código base único (Angular) optimizado para compilarse tanto como aplicación web (SPA) como aplicación móvil nativa (iOS/Android) utilizando Capacitor.
-* **Interfaz Responsiva:** Diseño de componentes adaptables a diferentes tamaños de pantalla mediante la grilla y utilidades visuales de Ionic.
+## Correr en local
 
-## Instalación y Despliegue Local
+Necesitas [Node.js](https://nodejs.org/) e [Ionic CLI](https://ionicframework.com/docs/cli).
 
-Para ejecutar este proyecto en un entorno de desarrollo local, asegúrate de tener [Node.js](https://nodejs.org/) e [Ionic CLI](https://ionicframework.com/docs/cli) instalados en tu sistema.
+```bash
+git clone https://github.com/fsandovalva-dev/RegistroApp.git
+cd RegistroApp
+npm install
+ionic serve
+```
 
-1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/fsandovalva-dev/RegistroApp.git
-   ```
-2. Instala las dependencias de Node:
-   ```bash
-   npm install
-   ```
-3. Levanta el servidor de desarrollo local:
-   ```bash
-   ionic serve
-   ```
-La aplicación se abrirá automáticamente en tu navegador por defecto en http://localhost:8100.
+La app abre en http://localhost:8100.
