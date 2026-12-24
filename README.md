@@ -24,7 +24,7 @@ Para ejecutar este proyecto en un entorno de desarrollo local, asegúrate de ten
 
 1. Clona el repositorio:
    ```bash
-   git clone [https://github.com/fsandovalva-dev/RegistroApp.git](https://github.com/fsandovalva-dev/RegistroApp.git)
+   git clone https://github.com/fsandovalva-dev/RegistroApp.git
    ```
 2. Instala las dependencias de Node:
    ```bash
